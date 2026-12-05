@@ -18,9 +18,13 @@
 
 ## Método e andamento
 
-Pesquisa: OpenAI/Codex nesta conversa. Auditorias: em preparação com uma segunda família de modelos. A primeira tentativa pelo Claude Code foi recusada pelo provedor antes de gerar conteúdo; não conta como auditoria. A identificação efetiva do modelo e suas respostas serão registradas somente após execução bem-sucedida.
+Pesquisa e revisões: **OpenAI/Codex**, com pesquisa web em fontes oficiais e consulta à aula 2. Auditorias: **Google/Gemini**, executadas pela CLI Gemini; o modelo que produziu ambas as respostas foi `gemini-3-flash-preview`, conforme as estatísticas das execuções. O modelo inicialmente selecionado pela CLI apresentou erro e não produziu os relatórios. São duas famílias distintas.
 
-A entrevista será registrada somente com perguntas e respostas realmente realizadas. A conclusão da parte C e a submissão dependem dessas respostas; este README será atualizado conforme a execução.
+As duas respostas do Gemini foram preservadas integralmente. A auditoria foi feita sobre o corpus fornecido, sem navegação independente, porque a ferramenta de pesquisa web do Gemini apresentou limite de cota. Na segunda execução, os dados de identificação do aluno foram removidos do material enviado. A tentativa anterior com Claude Code falhou antes de produzir conteúdo e não é contada como auditoria.
+
+Partes A e B concluídas. A parte C está em andamento: a sessão é conduzida no Codex seguindo a skill `grill-me`/`grilling`, de [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity), instalada localmente. Serão registradas somente perguntas e respostas realmente realizadas, uma pergunta por vez. A entrevista com o aluno decide o mapa acadêmico; não constitui pesquisa com beneficiários nem validação da operação interna da CAIXA.
+
+A conclusão do mapa, publicação e submissão dependem das oito respostas reais. Nenhuma rodada foi simulada. Este README será atualizado ao concluir a etapa C.
 
 ## Validação
 
