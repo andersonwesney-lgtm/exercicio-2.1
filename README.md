@@ -22,11 +22,15 @@ Pesquisa e revisões: **OpenAI/Codex**, com pesquisa web em fontes oficiais e co
 
 As duas respostas do Gemini foram preservadas integralmente. A auditoria foi feita sobre o corpus fornecido, sem navegação independente, porque a ferramenta de pesquisa web do Gemini apresentou limite de cota. Na segunda execução, os dados de identificação do aluno foram removidos do material enviado. A tentativa anterior com Claude Code falhou antes de produzir conteúdo e não é contada como auditoria.
 
-Partes A e B concluídas. A parte C está em andamento: a sessão é conduzida no Codex seguindo a skill `grill-me`/`grilling`, de [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity), instalada localmente. Serão registradas somente perguntas e respostas realmente realizadas, uma pergunta por vez. A entrevista com o aluno decide o mapa acadêmico; não constitui pesquisa com beneficiários nem validação da operação interna da CAIXA.
+Os oito arquivos estão preparados. A sessão da parte C foi conduzida no Codex seguindo a skill `grill-me`/`grilling`, de [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity), instalada localmente, com uma pergunta por vez. O transcript contém as interações reais e o mapa reúne 16 atores, oito no núcleo e oito no apoio. A entrevista acadêmica não constitui pesquisa com beneficiários nem validação da operação interna da CAIXA.
 
-A conclusão do mapa, publicação e submissão dependem das oito respostas reais. Nenhuma rodada foi simulada. Este README será atualizado ao concluir a etapa C.
+**Ressalva da entrevista:** na rodada 8, o aluno pediu duas vezes que o assistente respondesse. A escolha foi registrada como recomendação do assistente R8, separada das decisões D1–D7. Isso não equivale à adoção pessoal exigida no passo C.4 do tutorial. Na rodada 3, a resposta literal “execute” foi interpretada como aplicação da recomendação, com a interpretação explicitada. Nenhuma fala foi fabricada para atribuir uma escolha ao aluno.
 
 ## Validação
+
+Verificação local em 05/12/2026: **30 verificações passaram e uma ficou pendente**. Foram confirmados os oito arquivos, tamanhos mínimos, versões distintas, conteúdo integral dentro do limite do coletor, marcador, índice e os 16 atores nomeados no transcript. A pendência é a decisão pessoal da rodada 8. A existência de oito marcadores de rodada é uma checagem estrutural; não elimina essa ressalva pedagógica.
+
+Resultado oficial: aguardando execução do autograder após a publicação.
 
 O marcador [`.autograde-exercise`](.autograde-exercise) identifica o exercício `2.1`. Com a CLI instalada e autenticada, executar na raiz deste repositório:
 

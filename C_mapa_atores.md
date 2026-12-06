@@ -2,7 +2,7 @@
 
 **Aluno:** Anderson Wesney de Almeida Souza.
 **Serviço:** atendimento ao Seguro-Desemprego do trabalhador formal pelo CAIXA Cidadão/URA.
-**Estado:** versão provisória, construída após três rodadas respondidas. As rodadas 4–8 e a consolidação final estão pendentes. Este documento não constitui plano aprovado pela CAIXA ou pelo MTE.
+**Estado:** versão consolidada com as decisões D1–D7 e a recomendação R8 do assistente, solicitada pelo aluno na última rodada. A delegação de R8 está explicitada no transcript e é uma ressalva em relação à exigência de decisão pessoal do passo C.4 do tutorial. Este documento não constitui plano aprovado pela CAIXA ou pelo MTE.
 
 ## Escopo decidido
 
@@ -60,6 +60,10 @@ flowchart LR
   A08 -.->|"[P] apresenta críticas e barreiras"| A04
   A04 -.->|"[P] presta devolutiva sobre sugestões"| A08
   A07 -.->|"[P] fornece síntese agregada de problemas"| A04
+  A03 -.->|"[P] relata dificuldades para revisar mensagens"| A04
+  A04 -.->|"[P] articula validação do conteúdo e encaminhamentos"| A05
+  A01 -.->|"[P] relata compreensão e barreiras na escuta"| A04
+  A04 -.->|"[P] devolve resultados da revisão"| A01
 ```
 
 As setas [D] não significam que todos os serviços estejam disponíveis na mesma ligação. MTE e SINE tratam demandas conforme suas competências; SAC e Ouvidoria não concedem o benefício nem substituem recurso ao MTE. O atendimento por intérprete é alternativa de comunicação documentada, sem demonstração de transbordo da URA ou garantia de resolver toda demanda do Seguro-Desemprego.
@@ -89,14 +93,58 @@ Os nomes A01–A08 aparecem nominalmente na **rodada 2**; A09–A16, na **rodada
 | A15 | TCU | Apoio; controle externo | Fiscaliza o programa; não orienta o cidadão em cada ligação. | Atua em fiscalizações e acompanhamento de resultados. | F8, F10; D3. |
 | A16 | Intérprete de Libras/ICOM | Apoio; intermediário de acessibilidade | Interpreta atendimento da CAIXA na alternativa documentada; conexão direta com URA não demonstrada. | Entra na videochamada de interpretação e sai quando ela termina. | F11; D3. |
 
-## Pendências de evidência e de decisão
+## Prioridade de escuta e inclusão — D4
+
+A **rodada 4, D4**, definiu a prioridade de ouvir diretamente trabalhadores que recontataram ou desistiram, pessoas com barreiras auditivas ou de compreensão e pessoas com experiências bem resolvidas para comparação. Esses perfis são recortes do ator Trabalhador requerente, e não novas organizações ou personas apresentadas como entrevistados reais.
+
+A Representação de trabalhadores apoiará a escuta proposta sem substituir os relatos diretos. A seleção não ficará restrita a quem conseguiu registrar uma reclamação na Ouvidoria. A participação de quem desistiu ou teve dificuldade de acesso permite investigar experiências ausentes dos registros formais, enquanto os casos bem resolvidos ajudam a comparar condições e necessidades.
+
+A escuta com beneficiários ainda não foi executada. Esta decisão orienta o desenho da pesquisa; não autoriza afirmar resultados, frequências ou causas já confirmadas. A coordenação e a devolutiva propostas foram definidas na rodada de governança, D7.
+
+## Primeira prioridade de melhoria — D5
+
+A **rodada 5, D5**, priorizou a clareza das mensagens e dos encaminhamentos. A ação proposta é revisar a orientação com Atendente CAIXA Cidadão, Gestão do canal CAIXA e Ministério do Trabalho e Emprego, respeitando a distinção entre operação do canal e competência sobre o benefício. A revisão deve permitir ao trabalhador entender o que foi possível informar, o que permanece pendente e qual é o próximo passo ou destinatário.
+
+A compreensão da orientação revisada será avaliada com os perfis selecionados em D4. Casos bloqueados por informação incorreta, desatualizada ou indisponível serão registrados para investigação técnica, sem presumir que uma mudança de linguagem resolverá o problema. A definição da integração existente e das alçadas continua como pendência de evidência.
+
+Essas relações de colaboração são propostas para a melhoria: Atendente CAIXA Cidadão → Gestão do canal CAIXA, trazendo dificuldades da orientação; Gestão do canal CAIXA ↔ Ministério do Trabalho e Emprego, articulando conteúdo e encaminhamentos conforme competência; Trabalhador requerente → responsáveis pela revisão, relatando compreensão e barreiras. Não são fluxos atuais comprovados nem compromissos aceitos pelas instituições. O critério principal de sucesso foi definido em D6; a governança proposta, em D7.
+
+## Critério de sucesso — D6
+
+A **rodada 6, D6**, estabeleceu como critério principal a compreensão do próximo passo e do canal responsável. Na avaliação proposta, o trabalhador deverá conseguir explicar o que pode fazer após a orientação e a quem dirigir a demanda quando houver encaminhamento. Esse critério será observado nos diferentes perfis escolhidos em D4, registrando também dificuldades de acesso e compreensão.
+
+Os recontatos pelo mesmo motivo serão um indicador complementar. A análise deve distinguir repetição causada por orientação insuficiente de nova consulta motivada por mudança de situação ou de parcela. O indicador não será interpretado isoladamente como prova de resolução do benefício, conforme os limites da pesquisa B.
+
+Não há resultados medidos nem meta numérica definida. Primeiro será necessário estabelecer a situação inicial e um procedimento de observação consistente. A duração da chamada pode contextualizar o atendimento, mas não foi escolhida como critério principal de sucesso.
+
+## Coordenação e atualização — D7
+
+A **rodada 7, D7**, definiu Anderson Wesney de Almeida Souza como responsável pela versão acadêmica. Para eventual aplicação institucional, a Gestão do canal CAIXA é a coordenadora proposta, com apoio da Ouvidoria CAIXA e do Ministério do Trabalho e Emprego na validação, conforme as competências de cada ator.
+
+A revisão proposta é mensal e também sempre que novas evidências alterarem atores, relações ou pendências. Cada revisão deve preservar a rastreabilidade entre fonte, classificação da relação e mudança no mapa. A devolutiva aos trabalhadores e à Representação de trabalhadores integra a proposta, permitindo mostrar como os relatos influenciaram a análise.
+
+A denominação Gestão do canal CAIXA continua sendo um papel funcional: a unidade competente e suas alçadas não foram identificadas documentalmente. A coordenação proposta não atribui autoridade já comprovada, não cria obrigações para instituições e não significa que reuniões, entrevistas ou revisões mensais estejam agendadas. A aplicação institucional depende de confirmação de competência, disponibilidade e adesão.
+
+## Regra de evidência e pendências — R8
+
+A regra abaixo é a **recomendação R8 do assistente**, solicitada pelo aluno na rodada 8. Sua autoria está separada das decisões D1–D7: uma relação poderá ser reclassificada como documentada após documento oficial ou observação autorizada registrada, com fonte, data e escopo compatíveis com a afirmação. O registro deve indicar o que a evidência comprova, os seus limites e a alteração feita no mapa. Uma opinião ou a própria entrevista acadêmica não basta para comprovar o funcionamento interno do canal.
+
+Uma observação de atendimento sustenta apenas o recorte efetivamente observado; não comprova, por si só, arquitetura de sistemas ou competência formal. Para afirmar fornecedor, contrato ou alçada normativa, é necessário documento pertinente à responsabilidade alegada. Essa aplicação mantém o limite de evidência da pesquisa v3.
 
 Pendências de evidência, identificadas em B: alçada e telas do atendente; vínculo e supervisão; responsável formal pelo roteiro; fornecedor e contrato; arquitetura de dados; frequência atual das queixas específicas da URA; alcance da alternativa acessível. Respostas do aluno sobre o desenho do mapa não encerram essas lacunas factuais. A v3 define critérios para investigá-las.
 
-Pendências da entrevista: prioridade de escuta, prioridade de melhoria, critério de sucesso, manutenção do mapa e consolidação final. Esses pontos serão preenchidos somente após as respostas correspondentes, sem atribuir escolhas não feitas ao aluno.
+A pendência pedagógica é a adoção pessoal da regra R8: o aluno pediu que o assistente respondesse, em vez de escolher uma opção. A entrega preserva esse fato. As demais lacunas são de pesquisa sobre o serviço, não itens que possam ser encerrados por uma declaração do aluno ou do assistente.
+
+| Pendência | Evidência para reavaliar | Encaminhamento proposto |
+|---|---|---|
+| Integração URA–Dataprev | Documento de arquitetura vigente ou confirmação técnica específica, com componente e período identificados. | Coordenação proposta articula com áreas competentes; não desenhar conexão direta como fato enquanto faltar prova. |
+| Alçada do atendente e responsável pelo roteiro | Documento de atribuições e, quando cabível, demonstração autorizada das informações disponíveis. | Separar execução, supervisão, aprovação do roteiro e conteúdo do benefício. |
+| Fornecedor e responsabilidades técnicas | Contrato ou documento oficial aplicável à operação analisada. | Manter a categoria funcional sem nomear empresa não identificada. |
+| Queixas, compreensão e recontatos | Registros agregados ou pesquisa com período, categorias e método definidos. | Aplicar os perfis D4 e os critérios D6 sem extrapolar um ranking ou taxa de falha ainda não medidos. |
+| Alcance da alternativa acessível | Documento do serviço e avaliação autorizada da jornada específica. | Diferenciar oferta geral de interpretação e efetiva continuidade da demanda do benefício. |
 
 ## Fontes e decisões
 
 As fontes F1–F10 estão identificadas com links na [pesquisa v1](B_relatorio_assistente_v1.md#fontes-consultadas); F11–F12 e os limites de consulta estão na [pesquisa v3](B_relatorio_assistente_v3.md#8-fontes-e-evolução-rastreável). O diagrama representa canais e competências conforme essa pesquisa, com as hipóteses e propostas explicitamente separadas.
 
-Rastreabilidade atual: **D1** delimita serviço, objetivo e fronteira; **D2** define o núcleo e o apoio; **D3** determina a legenda e a preservação das incertezas. As três decisões podem ser conferidas no [transcript integral em andamento](C_grill_transcript.md).
+Rastreabilidade: **D1** delimita serviço, objetivo e fronteira; **D2** define o núcleo e o apoio; **D3** determina a legenda e a preservação das incertezas; **D4** escolhe os perfis prioritários de escuta e o apoio da representação; **D5** prioriza a clareza das mensagens e dos encaminhamentos; **D6** estabelece compreensão como critério principal e recontatos como complemento; **D7** define coordenação proposta, apoio, revisão e devolutiva. **R8** é a recomendação do assistente para evidência de fechamento, solicitada pelo aluno e identificada separadamente. Todas as interações constam no [transcript integral](C_grill_transcript.md).
