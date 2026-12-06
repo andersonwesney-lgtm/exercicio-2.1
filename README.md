@@ -30,7 +30,7 @@ Os oito arquivos estão preparados. A sessão da parte C foi conduzida no Codex 
 
 Verificação local em 05/12/2026: **30 verificações passaram e uma ficou pendente**. Foram confirmados os oito arquivos, tamanhos mínimos, versões distintas, conteúdo integral dentro do limite do coletor, marcador, índice e os 16 atores nomeados no transcript. A pendência é a decisão pessoal da rodada 8. A existência de oito marcadores de rodada é uma checagem estrutural; não elimina essa ressalva pedagógica.
 
-Resultado oficial: aguardando execução do autograder após a publicação.
+Validação oficial e submissão executadas em 05/12/2026 com `autograde validar 2.1 --auto-submit`. A CLI confirmou a gravação da submissão. O boletim e o comprovante detalhados foram preservados localmente; a ressalva sobre respostas curtas ou delegadas na entrevista permanece explícita.
 
 O marcador [`.autograde-exercise`](.autograde-exercise) identifica o exercício `2.1`. Com a CLI instalada e autenticada, executar na raiz deste repositório:
 
