@@ -39,3 +39,7 @@ autograde validar 2.1
 ```
 
 [Roteiro do professor](https://github.com/alexlopespereira/idp_governodigital/blob/main/exercicios/tutorial_2.1.md).
+
+## Revisão do mapa em 19/12/2026
+
+A [entrevista](C_grill_transcript.md) foi complementada com seis trechos literais da [sessão de 10/12 sobre o mesmo serviço](https://github.com/andersonwesney-lgtm/exercicio-3.1/blob/1dfcd2cba1098e6dee54d1440e6860e14b1d6d2f/C_grill_transcript.md). O [mapa](C_mapa_atores.md) explica como essas escolhas afetam o acesso, o atendimento humano condicional, os limites da informação técnica e a avaliação da orientação. Os registros e as ressalvas de 05/12 permanecem como histórico. A recomendação R8 continua com a autoria do assistente.

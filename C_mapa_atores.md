@@ -10,6 +10,19 @@ A jornada começa na busca de informação e termina com compreensão do próxim
 
 A **rodada 2, D2**, definiu oito atores no núcleo e os demais na camada de apoio. Núcleo significa prioridade de análise: não significa participação em todas as chamadas. Apoio não significa menor poder. Por exemplo, o CODEFAT tem influência estratégica, enquanto a Representação de trabalhadores integra o núcleo como participação proposta.
 
+## Como as escolhas de 10/12 afetam as relações
+
+As [perguntas e respostas complementares](C_grill_transcript.md#segunda-sessão-sobre-o-mesmo-atendimento-em-10122026) foram registradas ao desenhar o mesmo serviço no exercício 3.1. Elas esclarecem como interpretar as relações de D1, D3 e D6.
+
+| Decisão de Anderson em 10/12 | Consequência para o mapa de atores |
+|---|---|
+| Rodadas 2 e 7. O trabalhador precisa localizar o atendimento. | A01 começa consultando a informação pública do canal. O material de acesso orienta a escolha do telefone, e A02 passa a interagir com o trabalhador na ligação. |
+| Rodada 3. O autoatendimento pode resolver a dúvida. | O fluxo de A02 pode terminar ali. A03 orienta A01 apenas se houver conversa com um atendente. A passagem automática de A02 a A03 continua sem comprovação. |
+| Rodada 5. A base consultada permanece desconhecida. | A03 pode consultar informações de apoio. Não há evidência para ligar essa consulta a A10 ou para atribuir a A13 a gestão de uma base específica. |
+| Rodadas 1 e 6. A pessoa precisa saber como prosseguir. | Na escuta proposta, A04 pode pedir ao trabalhador que descreva a próxima ação e indique onde realizá-la. Registrar separadamente quem entendeu a ação e quem soube indicar o canal ajuda a localizar falhas de orientação. |
+
+Exemplo para a revisão das mensagens. Se uma pessoa sabe que precisa apresentar recurso, mas desconhece o canal, a equipe registra a dificuldade de encaminhamento. O recontato pode complementar a análise mesmo quando ocorre dias depois. O exemplo ilustra o critério de avaliação e não descreve um caso observado.
+
 ## Diagrama de relações
 
 Conforme **rodada 3, D3**, cada relação traz sua classificação:
@@ -41,7 +54,7 @@ flowchart LR
     A16["Intérprete de Libras/ICOM"]
   end
 
-  A01 -->|"[D] liga para consultar o pagamento"| A02
+  A01 -->|"[D] localiza o canal e liga para consultar o pagamento"| A02
   A02 -->|"[D] atendimento eletrônico; compreensão a verificar"| A01
   A03 -->|"[D] orientação humana quando disponível"| A01
   A01 -->|"[D] demanda do benefício ou recurso, conforme competência"| A05
