@@ -18,6 +18,7 @@ As [perguntas e respostas complementares](C_grill_transcript.md#segunda-sessão-
 |---|---|
 | Rodadas 2 e 7. O trabalhador precisa localizar o atendimento. | A01 começa consultando a informação pública do canal. O material de acesso orienta a escolha do telefone, e A02 passa a interagir com o trabalhador na ligação. |
 | Rodada 3. O autoatendimento pode resolver a dúvida. | O fluxo de A02 pode terminar ali. A03 orienta A01 apenas se houver conversa com um atendente. A passagem automática de A02 a A03 continua sem comprovação. |
+| Rodada 4. A conversa é percebida pelo trabalhador e a consulta interna fica nos bastidores. | A03 é um único ator com duas atividades. A seta de orientação mostra o contato com A01. A consulta interna continua separada desse contato. |
 | Rodada 5. A base consultada permanece desconhecida. | A03 pode consultar informações de apoio. Não há evidência para ligar essa consulta a A10 ou para atribuir a A13 a gestão de uma base específica. |
 | Rodadas 1 e 6. A pessoa precisa saber como prosseguir. | Na escuta proposta, A04 pode pedir ao trabalhador que descreva a próxima ação e indique onde realizá-la. Registrar separadamente quem entendeu a ação e quem soube indicar o canal ajuda a localizar falhas de orientação. |
 

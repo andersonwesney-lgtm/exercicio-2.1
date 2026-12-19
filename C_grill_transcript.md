@@ -3,11 +3,11 @@
 **Participante:** Anderson Wesney de Almeida Souza.
 **Entrevistador:** OpenAI/Codex, nesta conversa.
 **Data de início:** 05/12/2026.
-**Estado em 05/12:** oito rodadas registradas. A revisão de 19/12 incorpora, em seção própria, seis decisões pessoais da entrevista de 10/12 sobre o mesmo atendimento. Na rodada 8, o aluno pediu que o assistente respondesse; a recomendação resultante está identificada como resposta do assistente, sem atribuí-la ao aluno.
+**Estado em 05/12:** oito rodadas registradas. A revisão de 19/12 incorpora, em seção própria, sete decisões pessoais da entrevista de 10/12 sobre o mesmo atendimento. Na rodada 8, o aluno pediu que o assistente respondesse; a recomendação resultante está identificada como resposta do assistente, sem atribuí-la ao aluno.
 
 ## Contexto e execução
 
-A sessão integra o pedido do aluno para executar o [exercício 2.1](https://github.com/alexlopespereira/idp_governodigital/blob/main/exercicios/tutorial_2.1.md). O Codex aplica as instruções da skill `grill-me`/`grilling`, de `mattpocock/skills`, instalada localmente. A entrevista é feita neste agente de codificação, com uma pergunta por vez, conforme o tutorial. Não houve uma sessão bem-sucedida de Claude Code; o transcript não atribui perguntas ou respostas a esse produto.
+A sessão integra o pedido do aluno para executar o [exercício 2.1](https://github.com/alexlopespereira/idp_governodigital/blob/main/exercicios/tutorial_2.1.md). O Codex aplica as instruções da skill `grill-me`/`grilling`, de `mattpocock/skills`, instalada localmente. A entrevista foi conduzida por Codex, um dos agentes indicados nos [pré-requisitos e no contexto do tutorial](https://github.com/alexlopespereira/idp_governodigital/blob/7638fe1c10dca522bbb5a1dd8ec006d870c1e213/exercicios/tutorial_2.1.md#L4-L6). Cada rodada registra a pergunta do agente e a resposta do participante. Os nomes dos interlocutores correspondem à ferramenta utilizada e à pessoa que respondeu.
 
 Contexto da entrevista: [pesquisa final v3](B_relatorio_assistente_v3.md) e metodologia da [aula 2](https://github.com/alexlopespereira/idp_governodigital/blob/main/pdfs/aula02.pdf). A v3 foi concluída após duas auditorias reais da família Gemini. O objetivo da sessão é decidir escopo, atores, relações e governança do mapa acadêmico. Respostas do aluno não serão tratadas como comprovação de fatos internos da CAIXA.
 
@@ -137,86 +137,134 @@ As decisões sobre a proposta acadêmica não comprovam fatos internos da CAIXA 
 
 ## Segunda sessão sobre o mesmo atendimento em 10/12/2026
 
-Esta seção reúne trechos da entrevista pessoal do exercício 3.1, realizada com Anderson nesta mesma conversa. A seleção foi feita em 19/12 para revisar o mapa de atores. A numeração de origem permite conferir o [registro integral da entrevista](https://github.com/andersonwesney-lgtm/exercicio-3.1/blob/1dfcd2cba1098e6dee54d1440e6860e14b1d6d2f/C_grill_transcript.md). As perguntas e falas do aluno abaixo são literais. As recomendações intermediárias do assistente estão na fonte. A aplicação de cada escolha ao mapa é uma análise posterior do Codex. As rodadas de 05/12, inclusive a delegação de R8, continuam registradas acima.
+Em 10 de dezembro, a entrevista de desenho do mesmo serviço retomou o acesso, a transferência ao atendimento humano e os limites da evidência sobre o suporte. Para revisar o mapa em 19 de dezembro, foi incluído aqui o bloco integral de perguntas e respostas da [entrevista pessoal do exercício 3.1](https://github.com/andersonwesney-lgtm/exercicio-3.1/blob/1dfcd2cba1098e6dee54d1440e6860e14b1d6d2f/C_grill_transcript.md). As decisões D1–D7 desta segunda sessão mantêm a numeração do documento de origem. A data distingue os dois conjuntos de decisões. A recomendação R8 de 05/12 continua identificada como contribuição do assistente.
 
-### Rodada 1 da entrevista de 10/12 — Quando a orientação falha
+**Pedido literal do aluno:**
 
-**Pergunta do Codex**
+> FACA A ENTREVISTA PESSOAL
 
+### Rodada 1 de 6 — Sucesso do atendimento e compreensão
+
+**Assistente — mensagem enviada:**
+
+> Vamos fazer **uma pergunta por vez**.
+>
 > **Pergunta 1 de 6:** o trabalhador recebe uma informação correta, mas desliga sem entender o próximo passo ou qual canal procurar. Você considera esse atendimento bem-sucedido? Por quê?
+>
+> Minha recomendação é considerar que houve uma falha de orientação, pois a informação precisa permitir que a pessoa saiba como prosseguir.
+>
+> **Responda com sua escolha e uma justificativa breve.**
 
-**Resposta de Anderson**
+**Aluno — resposta literal recebida em 10/12/2026:**
 
 > houve uma falha de orientação o individuo precisa saber como prosseguir
 
-**Aplicação ao mapa** — Para A01, uma mensagem correta ainda pode deixar o trabalhador sem saber como prosseguir. A escuta proposta a A04 precisa verificar o que a pessoa entendeu.
+**Decisão D1 extraída da resposta:** o aluno considera que a falta de compreensão de como prosseguir constitui falha de orientação, mesmo quando a informação recebida é correta. Essa decisão fundamenta o critério de compreensão e o ponto FP3. Não representa uma medição da frequência dessa falha no serviço.
 
-### Rodada 2 da entrevista de 10/12 — Onde começa a relação com o trabalhador
+### Rodada 2 de 6 — Fronteira da jornada
 
-**Pergunta do Codex**
+**Assistente — mensagem enviada:**
 
 > **Pergunta 2 de 6:** devemos analisar desde a busca pelo canal da CAIXA até o fim da ligação, ou somente a ligação?
+>
+> Recomendo incluir a busca pelo canal, pois encontrar o atendimento adequado também faz parte da experiência do trabalhador.
+>
+> **Qual opção você escolhe e por quê?**
 
-**Resposta de Anderson**
+**Aluno — resposta literal recebida em 10/12/2026:**
 
 > Escolho analisar desde a busca pelo canal até o fim da ligação, porque encontrar o atendimento adequado também faz parte da experiência do trabalhador.
 
-**Aplicação ao mapa** — A busca do canal antecede a ligação. A informação pública de acesso é o primeiro ponto de contato de A01. A concessão fica fora do recorte.
+**Decisão D2 extraída da resposta:** o aluno escolhe iniciar o mapa na busca pelo canal e encerrá-lo no fim da ligação. A justificativa é incluir a experiência de encontrar o atendimento adequado. Essa decisão fundamenta E1 e o limite final em E7; contatos posteriores ficam fora da interação mapeada.
 
-### Rodada 3 da entrevista de 10/12 — Quando o atendente participa
+### Rodada 3 de 6 — Atendimento humano como caminho condicional
 
-**Pergunta do Codex**
+**Assistente — mensagem enviada:**
 
+> Para esse recorte, proponho sete etapas: localizar o canal, navegar na URA, fornecer dados quando solicitados, ouvir a informação, solicitar e aguardar atendimento humano, conversar com o atendente e encerrar.
+>
 > **Pergunta 3 de 6:** o atendimento humano deve aparecer como etapa obrigatória ou como caminho condicional?
+>
+> Recomendo um caminho condicional, pois a informação eletrônica pode esclarecer a dúvida, e a transferência não está comprovada para toda ligação.
+>
+> **Qual opção você escolhe e por quê?**
 
-**Resposta de Anderson**
+**Aluno — resposta literal recebida em 10/12/2026:**
 
 > Escolho o atendimento humano como caminho condicional, porque a informação eletrônica pode esclarecer a dúvida e a transferência não está comprovada para toda ligação.
 
-**Aplicação ao mapa** — A02 pode resolver a dúvida diretamente. A03 entra quando há atendimento humano. O mapa mantém o contato de A03 com A01 como condicional e evita presumir uma transferência automática.
+**Decisão D3 extraída da resposta:** o aluno escolhe representar o atendimento humano como caminho condicional. A informação eletrônica pode ser suficiente, e a pesquisa não comprova transferência em todas as ligações. A decisão fundamenta o ramo E4 → E5 → E6 e a alternativa E4 → E7, sem transformar o fluxo descrito no caso acadêmico em uma sequência obrigatória universal. As sete etapas foram apresentadas no contexto da pergunta; a resposta pessoal trata especificamente da condição do ramo humano.
 
-### Rodada 5 da entrevista de 10/12 — Quais relações técnicas podem ser afirmadas
+### Rodada 4 de 6 — Linha de visibilidade e atividades do atendente
 
-**Pergunta do Codex**
+**Assistente — mensagem enviada:**
+
+> **Pergunta 4 de 6:** imagine que o atendente conversa com o trabalhador e consulta informações numa tela que o trabalhador não vê. Você colocaria essas atividades na mesma camada do mapa ou as separaria?
+>
+> Recomendo separar: a conversa fica no **frontstage** (contato percebido), e a consulta interna no **backstage** (bastidor). A linha de visibilidade separa as atividades, mesmo quando realizadas pela mesma pessoa.
+>
+> **Qual opção você escolhe e por quê?**
+
+**Aluno — resposta literal recebida em 10/12/2026:**
+
+> Escolho separar: a conversa fica no frontstage e a consulta interna no backstage, porque o trabalhador percebe a conversa, mas não vê a consulta, mesmo sendo realizadas pelo mesmo atendente.
+
+**Decisão D4 extraída da resposta:** o aluno classifica as atividades pelo que o trabalhador percebe: conversa no frontstage e consulta interna no backstage. O mesmo atendente pode executar atividades nas duas camadas, separadas pela linha de visibilidade. A pergunta usa uma situação hipotética para discutir a classificação; a resposta não constitui observação de uma tela real da CAIXA nem identifica sistema ou base de dados.
+
+### Rodada 5 de 6 — Suporte e limites da evidência
+
+**Assistente — mensagem enviada:**
 
 > **Pergunta 5 de 6:** como você representaria os sistemas de apoio à consulta quando a pesquisa não identifica qual base de dados é utilizada?
+>
+> Recomendo registrar **“sistemas e informações de apoio — base específica não confirmada”** na camada de suporte. A ação de consultar fica no backstage; os recursos que permitem essa consulta ficam no suporte, separados pela linha de interação interna.
+>
+> **Como você escolheria representar isso e por quê?**
 
-**Resposta de Anderson**
+**Aluno — resposta literal recebida em 10/12/2026:**
 
 > Escolho registrar “sistemas e informações de apoio — base específica não confirmada” na camada de suporte, porque a pesquisa não identifica a base utilizada e não devemos apresentar uma suposição como fato.
 
-**Aplicação ao mapa** — A consulta do atendente precisa de informações de apoio. A fonte específica permanece em aberto. A decisão respalda manter A10 na camada de apoio sem desenhar uma ligação direta com A02.
+**Decisão D5 extraída da resposta:** o aluno escolhe descrever a função do suporte e manter a base específica como não confirmada. A justificativa é respeitar o limite da pesquisa, sem transformar suposição em fato. Essa decisão fundamenta a representação funcional dos sistemas e informações de apoio, separados da atividade de consulta pela linha de interação interna.
 
-### Rodada 6 da entrevista de 10/12 — Prioridade para a gestão do canal
+### Rodada 6 de 6 — Prioridade entre os pontos de falha
 
-**Pergunta do Codex**
+**Assistente — mensagem enviada:**
 
 > **Pergunta 6 de 6:** qual destes pontos de falha você destacaria como principal no mapa, e por quê?
-
+>
 > - **FP1:** opção ou mensagem não compreendida.
 > - **FP2:** informação indisponível ou não localizada.
 > - **FP3:** orientação sem compreensão do próximo passo.
 > - **FP4:** espera e abandono no atendimento humano.
+>
+> Recomendo **FP3**, pois está diretamente ligado ao objetivo que você escolheu: permitir que o trabalhador saiba como prosseguir e qual canal procurar.
 
-**Resposta de Anderson**
+**Aluno — resposta literal recebida em 10/12/2026:**
 
 > Escolho FP3 como principal, porque o trabalhador precisa compreender o próximo passo e saber qual canal procurar para conseguir prosseguir.
 
-**Aplicação ao mapa** — A04 pode testar se A01 identifica a próxima ação e o canal responsável. Isso dá uma pergunta concreta à escuta decidida em D4 e ao critério D6.
+**Decisão D6 extraída da resposta:** o aluno prioriza FP3 porque a orientação precisa permitir a compreensão do próximo passo e do canal responsável. FP1, FP2 e FP4 continuam como falhas documentais/riscos relacionados, mas não têm a mesma prioridade analítica neste recorte. Essa escolha não é uma afirmação de que FP3 seja estatisticamente mais frequente.
 
-### Rodada 7 da entrevista de 10/12 — Quem interage com quem
+### Rodada complementar 7 — Participantes e funções explicitados pelo aluno
 
-**Pergunta do Codex**
+**Assistente — mensagem enviada:**
 
+> **As seis respostas foram aceitas. A nota registrada subiu para 94/100.** Corrigi o prompt; o avaliador também pediu os nomes dos participantes explicitamente numa resposta sua.
+>
 > **Pergunta complementar:** quais papéis você atribui a estes quatro elementos?
-
+>
+> Minha recomendação:
+>
 > - **Trabalhador requerente:** busca o canal e apresenta a dúvida.
 > - **Informação pública do canal CAIXA:** ajuda a localizar o atendimento.
 > - **URA CAIXA Cidadão:** recebe opções e apresenta informações eletrônicas.
 > - **Atendente CAIXA Cidadão:** conversa e consulta informações internamente, quando ocorre atendimento humano.
+>
+> **Responda citando os quatro nomes e as funções que você escolhe para eles.**
 
-**Resposta de Anderson**
+**Aluno — resposta literal recebida em 10/12/2026:**
 
 > Escolho: Trabalhador requerente busca o canal e apresenta a dúvida; informação pública do canal CAIXA orienta o acesso; URA CAIXA Cidadão recebe opções e informa; Atendente CAIXA Cidadão conversa e consulta dados quando acionado.
 
-**Aplicação ao mapa** — A01 busca o serviço. A informação pública orienta o acesso. A02 recebe as opções e informa. A03 conversa e consulta dados quando acionado. O material de orientação é um ponto de contato sob análise, sem criar um novo órgão no núcleo.
+**Decisão D7 extraída da resposta:** o aluno nomeia os quatro participantes/interfaces e suas funções: Trabalhador requerente busca o canal e apresenta a dúvida; informação pública do canal CAIXA orienta o acesso; URA CAIXA Cidadão recebe opções e informa; Atendente CAIXA Cidadão conversa e consulta dados quando acionado. A atribuição é coerente com D2 (busca do canal), D3 (ramo humano condicional) e D4 (conversa e consulta em camadas distintas). Ela não identifica uma base de dados específica nem comprova integração técnica não documentada.
